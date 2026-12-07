@@ -1,0 +1,47 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.env.local
+
+# Python Virtual Environments & Caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node & Frontend Build Outputs
+node_modules/
+dist/
+dist-ssr/
+
+# Uploaded CVs (protect candidate PII)
+uploads/*
+!uploads/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Database Dumps & Backups (preserve schema script database-research/scripts/*.sql)
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*dump*.sql
+*backup*.sql
+
+# Local Temp, Office Lock Files & IDE/OS
+~$*
+*.tmp
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
